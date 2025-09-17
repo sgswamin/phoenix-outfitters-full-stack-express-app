@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Products — Phoenix Outfitters</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">Phoenix Outfitters</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Products</h2>
+    <p>Select products and set quantity to calculate total cost (prices come from the database).</p>
+
+    <div id="products-area" class="products-area">
+      <!-- Products will be rendered here by app.js -->
+    </div>
+
+    <div class="checkout">
+      <h3>Order Summary</h3>
+      <p id="selected-count">Selected items: 0</p>
+      <p id="subtotal">Subtotal: $0.00</p>
+      <p id="tax">Tax (7%): $0.00</p>
+      <p id="shipping">Shipping/Processing (1%): $0.00</p>
+      <p id="total" class="total">Total: $0.00</p>
+      <button id="checkout-btn" class="btn" disabled>Checkout</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; Phoenix Outfitters</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
